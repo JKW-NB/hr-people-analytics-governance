@@ -3,8 +3,8 @@
 > **研究视角**：数据运营（People Analytics）× 数据治理（MDM / DQC / 数据安全合规）  
 > **服务对象**：CHRO、HRBP 团队、数据治理委员会、业务部门负责人  
 > **技术栈**：`DuckDB SQL` · `Python (Pandas / SciPy / Matplotlib)` · `ECharts 本地单文件交互看板`  
-> **正式治理白皮书底稿**：[点击阅读《HR 数据治理与组织效能运营白皮书》](report/HR数据治理与组织效能运营白皮书.md)  
-> **本地交互式看板**：下载后浏览器双击打开 [`outputs/hr_governance_ops_dashboard.html`](outputs/hr_governance_ops_dashboard.html)（含实时 **Break-even 留才预算滑块模拟器**）
+> **在线交互式看板（GitHub Pages 一键预览）**：[点击直接打开 HR 数据治理与组织效能看板](https://jkw-nb.github.io/hr-people-analytics-governance/)（含实时 **Break-even 留才预算滑块模拟器**）  
+> **正式治理白皮书底稿**：[点击阅读《HR 数据治理与组织效能运营白皮书》](report/HR数据治理与组织效能运营白皮书.md) · 本地离线版：[`outputs/hr_governance_ops_dashboard.html`](outputs/hr_governance_ops_dashboard.html)
 
 ---
 
